@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://pqvroude61bi"]
+
+[resource]
+resource_name = "SimpleProceduralLeaf"
+cull_mode = 2
+albedo_color = Color(0.51373196, 0.8870932, 0.41835305, 1)
+roughness = 0.95

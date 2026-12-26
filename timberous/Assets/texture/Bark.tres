@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c4u8ypkxo7hkn"]
+
+[ext_resource type="Texture2D" uid="uid://3vr4n50j0byo" path="res://Assets/texture/map-sementara1_Bark.png" id="1_hk6wt"]
+
+[resource]
+resource_name = "Bark"
+cull_mode = 2
+albedo_color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+albedo_texture = ExtResource("1_hk6wt")
+roughness = 0.8363637
+normal_enabled = true
+normal_texture = ExtResource("1_hk6wt")
+uv1_scale = Vector3(15, 15, 1)
+uv1_offset = Vector3(0, -14, 0)
+metadata/_gltf_primary_texture_coord = 0
