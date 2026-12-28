@@ -1,0 +1,84 @@
+{
+    "koleksi": "kunci",
+    "material": {
+        "tembaga": {
+            "rgba": [0.8, 0.7, 0.35, 1.0],
+            "roughness": 0.28,
+            "metallic": 0.9
+        }
+    },
+    "objek": [
+        {
+            "name": "kunci rumah",
+            "join": true,
+            "location": [0.0, 0.0, 0.0],
+            "rotation_deg": [0.0, 0.0, 0.0],
+            "parts": [
+                {
+                    "type": "torus",
+                    "name": "gagang kunci",
+                    "major_segments": 12,
+                    "minor_segments": 8,
+                    "major_radius": 0.35,
+                    "minor_radius": 0.08,
+                    "location": [0.0, 0.0, 0.0],
+                    "scale": [1.0, 1.0, 0.65],
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cylinder",
+                    "name": "leher kunci",
+                    "vertices": 12,
+                    "radius": 0.085,
+                    "depth": 0.08,
+                    "delete_face_dirs": ["top"],
+                    "location": [0.46, 0.0, 0.0],
+                    "rotation_deg": [0.0, 90.0, 0.0],
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cylinder",
+                    "name": "batang kunci",
+                    "vertices": 12,
+                    "radius": 0.06,
+                    "depth": 1.0,
+                    "delete_face_dirs": ["bottom"],
+                    "location": [1.0, 0.0, 0.0],
+                    "rotation_deg": [0.0, 90.0, 0.0],
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cube",
+                    "name": "gigi kunci 1",
+                    "size": 0.1,
+                    "scale": [1.0, 1.8, 0.6],
+                    "location": [1.12, -0.11, 0.0],
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cube",
+                    "name": "gigi kunci 2",
+                    "size": 0.1,
+                    "scale": [0.8, 1.2, 0.6],
+                    "location": [1.28, -0.08, 0.0],
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cube",
+                    "name": "gigi kunci 3",
+                    "size": 0.1,
+                    "scale": [1.1, 2.2, 0.6],
+                    "location": [1.44, -0.13, 0.0],
+                    "material": "tembaga"
+                }
+            ],
+            "connections": [
+                {
+                    "from": "leher kunci",
+                    "to": "batang kunci",
+                    "mode": "face"
+                }
+            ]
+        }
+    ]
+}

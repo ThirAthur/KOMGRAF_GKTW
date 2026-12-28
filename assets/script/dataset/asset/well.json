@@ -1,0 +1,114 @@
+{
+    "koleksi": "well",
+    "material":{
+        "dasar":{
+            "rgba":[1.0,0.3,1.0,1.0],
+            "roughness": 1.0,
+            "texture": "../dinding sumur.png"
+        },
+        "ember_biru":{
+            "rgba":[0.15, 0.45, 0.85, 1.0],
+            "roughness": 0.4
+        },
+        "besi_gagang":{
+            "rgba":[0.7, 0.72, 0.75, 1.0],
+            "roughness": 0.3,
+            "metallic": 0.9
+        }
+    },
+    "objek":[
+        {
+
+            "name": "dinding sumur",
+            "join": true,
+            "uv_project": "smart",
+            "parts": [
+                {
+                    "type": "cylinder",
+                    "name": "silinder luar",
+                    "vertices": 8,
+                    "radius": 0.6,
+                    "depth": 0.8,
+                    "end_fill_type": "NOTHING",
+                    "location": [0.0, 0.0, 0.4],
+                    "material": "dasar"
+                },
+                {
+                    "type": "cylinder",
+                    "name": "silinder dalam",
+                    "vertices": 6,
+                    "radius": 0.45,
+                    "depth": 0.8,
+                    "end_fill_type": "NOTHING",
+                    "location": [0.0, 0.0, 0.4],
+                    "material": "dasar"
+                }
+            ],
+            "connections": [
+                {
+                    "from": "silinder luar",
+                    "to": "silinder dalam",
+                    "mode": "bridge",
+                    "from_dir": "top",
+                    "to_dir": "top"
+                },
+                {
+                    "from": "silinder luar",
+                    "to": "silinder dalam",
+                    "mode": "bridge",
+                    "from_dir": "bottom",
+                    "to_dir": "bottom"
+                }
+            ]
+        },
+        {
+            "name": "ember",
+            "join": true,
+            "parts": [
+                {
+                    "type": "cone",
+                    "name": "ember luar",
+                    "vertices": 12,
+                    "radius1": 0.16,
+                    "radius2": 0.22,
+                    "depth": 0.35,
+                    "delete_face_dirs": ["top"],
+                    "location": [0.9, 0.0, 0.175],
+                    "material": "ember_biru"
+                },
+                {
+                    "type": "cone",
+                    "name": "ember dalam",
+                    "vertices": 12,
+                    "radius1": 0.145,
+                    "radius2": 0.205,
+                    "depth": 0.33,
+                    "delete_face_dirs": ["top"],
+                    "location": [0.9, 0.0, 0.185],
+                    "material": "ember_biru"
+                },
+                {
+                    "type": "torus",
+                    "name": "gagang ember",
+                    "major_segments": 12,
+                    "minor_segments": 8,
+                    "major_radius": 0.22,
+                    "minor_radius": 0.012,
+                    "location": [0.9, 0.0, 0.34],
+                    "rotation_deg": [90.0, 0.0, 0.0],
+                    "material": "besi_gagang"
+                }
+            ],
+            "connections": [
+                {
+                    "from": "ember luar",
+                    "to": "ember dalam",
+                    "mode": "bridge",
+                    "from_dir": "top",
+                    "to_dir": "top"
+                }
+            ]
+        }
+    ]
+
+}

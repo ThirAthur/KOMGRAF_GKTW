@@ -1,0 +1,45 @@
+{
+    "koleksi": "sack",
+    "material": {
+        "tembaga": {
+            "rgba": [0.8, 0.7, 0.35, 1.0],
+            "roughness": 0.28,
+            "texture": "../karung.png"
+        }
+    },
+    "objek":[
+        {
+            "name": "karung",
+            "join": true,
+            "location": [0.0, 0.0, 0.0],
+            "rotation_deg": [0.0,0.0,0.0],
+            "parts":[
+                {
+                    "type": "cube",
+                    "name": "bungkus karung",
+                    "size": 1.2,
+                    "scale": [1.0,1.7,0.3],
+                    "bevel": {
+                        "width": 0.07,
+                        "segments": 3,
+                        "affect": "VERTICES"
+                    },
+                    "material": "tembaga"
+                },
+                {
+                    "type": "cube",
+                    "name": "bungkus karung",
+                    "size": 1.2,
+                    "scale": [1.0,1.7,0.3],
+                    "location": [0.0,0.0,0.4],
+                    "bevel": {
+                        "width": 0.07,
+                        "segments": 3,
+                        "affect": "VERTICES"
+                    },
+                    "material": "tembaga"
+                }
+            ]
+        }
+    ]
+}
