@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://behtab4rl8gin"]
+
+[ext_resource type="PackedScene" uid="uid://bs2pbf0g887wq" path="res://Assets/BlendFile/lamp.glb" id="1_8rjs0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8rjs0"]
+
+[node name="lamp" unique_id=81928278 instance=ExtResource("1_8rjs0")]
+
+[node name="lampu tiang" parent="." index="0" unique_id=1390035185]
+light_energy = 10.691
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=83418552]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=536674042]
+transform = Transform3D(0.46, 0, 0, 0, 2.935, 0, 0, 0, 0.46, 0, 1.4811862, 0)
+shape = SubResource("BoxShape3D_8rjs0")
